@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+
+# Sources de travail locales (non publiées) : originaux photo avec métadonnées, captures, graphe
+/batiment/
+/logo/
+/log/
+/face/
+/salles/
+/photo/
+/graphify-out/
+.env
