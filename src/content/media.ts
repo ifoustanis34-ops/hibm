@@ -13,7 +13,7 @@ import type { GalleryItem, Person } from "./types";
  */
 export const slots = {
   hero: { path: "/images/campus/hero", label: "Façade du bâtiment principal", alt: "Le bâtiment principal de l’Institut Universitaire HIBM à Mendong, Yaoundé" },
-  presentation: { path: "/images/campus/presentation", label: "Les étudiants dans la cour du campus", alt: "Les étudiants de l’Institut Universitaire HIBM rassemblés dans la cour du campus" },
+  presentation: { path: "/images/campus/presentation-etudiants", label: "Les étudiants dans la cour du campus", alt: "Les étudiants de l’Institut Universitaire HIBM rassemblés dans la cour du campus" },
   admissions: { path: "/images/campus/admissions", label: "Étudiants en cours", alt: "Étudiants en cours dans une salle de l’Institut Universitaire HIBM" },
   institut: { path: "/images/campus/institut", label: "Bâtiment principal", alt: "L’Institut Universitaire HIBM" },
   contact: { path: "/images/campus/acces", label: "Entrée de l’établissement", alt: "Entrée de l’Institut Universitaire HIBM" },

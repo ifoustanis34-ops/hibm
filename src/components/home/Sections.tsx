@@ -80,9 +80,9 @@ export async function Presentation() {
             </Link>
           </Reveal>
         </div>
-        <Reveal y={50} className="relative">
-          <div className="absolute -left-6 -top-6 hidden h-2/3 w-2/3 border border-brass/40 lg:block" aria-hidden />
-          <Photo asset={img} sizes="(min-width:1024px) 45vw, 100vw" className="relative aspect-[4/5] w-full" />
+        <Reveal y={50} className="relative self-center">
+          <div className="absolute -left-6 -top-6 hidden aspect-[3/2] w-2/3 border border-brass/40 lg:block" aria-hidden />
+          <Photo asset={img} sizes="(min-width:1024px) 45vw, 100vw" className="relative aspect-[3/2] w-full" />
           <p className="mt-4 flex items-center gap-3 text-xs text-muted">
             <span className="h-px w-6 bg-brass" aria-hidden />
             {format(tp.caption, { district: site.address.district, city: site.address.city })}
