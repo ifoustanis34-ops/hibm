@@ -132,6 +132,11 @@ const POLE_LAYOUT = [
 
 export async function PolesShowcase({ poles }: { poles: Pole[] }) {
   const { locale, t, lp } = await getI18n();
+  // Les pôles illustrés par une vraie photographie occupent les grandes cases ;
+  // les autres sont présentés en cartes typographiques (aucun espace « photo à venir »).
+  const ordered = poles
+    .map((pole) => ({ pole, asset: resolveImage(pole.image, pole.shortName, format(t.home.poles.imageAlt, { name: pole.name }), locale) }))
+    .sort((a, b) => Number(!!b.asset.src) - Number(!!a.asset.src) || a.pole.number - b.pole.number);
   return (
     <section className="bg-ivory py-24 md:py-36" aria-labelledby="poles-title">
       <div className="container-x">
@@ -150,23 +155,33 @@ export async function PolesShowcase({ poles }: { poles: Pole[] }) {
         </div>
 
         <ul className="mt-16 grid auto-rows-[minmax(260px,auto)] gap-4 md:grid-cols-4 md:gap-5">
-          {poles.map((p, i) => {
+          {ordered.map(({ pole: p, asset }, i) => {
             const big = i === 0;
-            const asset = resolveImage(p.image, p.shortName, format(t.home.poles.imageAlt, { name: p.name }), locale);
             return (
               <Reveal as="li" key={p.slug} delay={(i % 4) * 0.06} className={cn("relative", POLE_LAYOUT[i])}>
                 <Link
                   href={lp(`/formations/${p.slug}`)}
                   className="group relative flex h-full min-h-[300px] flex-col justify-end overflow-hidden bg-ink text-white"
                 >
-                  <Photo
-                    asset={asset}
-                    dark
-                    compact
-                    sizes={big ? "(min-width:768px) 50vw, 100vw" : "(min-width:768px) 25vw, 100vw"}
-                    className="absolute inset-0 transition-transform duration-[1.4s] ease-[var(--ease-out-expo)] group-hover:scale-[1.05]"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/45 to-ink/0 transition-opacity duration-700 group-hover:opacity-95" aria-hidden />
+                  {asset.src ? (
+                    <>
+                      <Photo
+                        asset={asset}
+                        dark
+                        compact
+                        sizes={big ? "(min-width:768px) 50vw, 100vw" : "(min-width:768px) 25vw, 100vw"}
+                        className="absolute inset-0 transition-transform duration-[1.4s] ease-[var(--ease-out-expo)] group-hover:scale-[1.05]"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/45 to-ink/0 transition-opacity duration-700 group-hover:opacity-95" aria-hidden />
+                    </>
+                  ) : (
+                    <span
+                      aria-hidden
+                      className="pointer-events-none absolute -right-2 -top-6 font-display text-[11rem] italic leading-none text-white/[0.06] transition-colors duration-700 group-hover:text-brass/20"
+                    >
+                      0{p.number}
+                    </span>
+                  )}
                   <div className="relative p-6 md:p-8">
                     <span className="font-display text-lg italic text-brass-soft">
                       {t.common.pole} 0{p.number}
@@ -175,7 +190,7 @@ export async function PolesShowcase({ poles }: { poles: Pole[] }) {
                     <p
                       className={cn(
                         "mt-3 max-w-md text-sm leading-relaxed text-white/70 transition-all duration-700",
-                        !big && "md:max-h-0 md:opacity-0 md:group-hover:max-h-40 md:group-hover:opacity-100",
+                        !big && asset.src && "md:max-h-0 md:opacity-0 md:group-hover:max-h-40 md:group-hover:opacity-100",
                       )}
                     >
                       {p.summary}
@@ -331,7 +346,7 @@ export async function CampusLife() {
       <div className="container-x">
         <div className="mb-16 flex flex-col justify-between gap-10 lg:flex-row lg:items-end">
           <SectionHeader
-            index="07"
+            index="06"
             eyebrow={t.home.life.eyebrow}
             title={<span id="life-title">{t.home.life.title}</span>}
             intro={t.home.life.intro}
@@ -355,7 +370,7 @@ export async function TutellesSection() {
     <section className="py-24 md:py-36" aria-labelledby="tutelles-title">
       <div className="container-x">
         <SectionHeader
-          index="08"
+          index="07"
           eyebrow={t.home.tutelles.eyebrow}
           title={<span id="tutelles-title">{t.home.tutelles.title}</span>}
           className="mb-16"
@@ -376,7 +391,7 @@ export async function NewsPreview({ articles }: { articles: Article[] }) {
     <section className="py-24 md:py-36" aria-labelledby="news-title">
       <div className="container-x">
         <div className="mb-16 flex flex-col justify-between gap-10 lg:flex-row lg:items-end">
-          <SectionHeader index="10" eyebrow={t.home.news.eyebrow} title={<span id="news-title">{t.home.news.title}</span>} />
+          <SectionHeader index="09" eyebrow={t.home.news.eyebrow} title={<span id="news-title">{t.home.news.title}</span>} />
           <Reveal>
             <ButtonLink href={lp("/actualites")} variant="outline">
               {t.home.news.all}
@@ -416,7 +431,7 @@ export async function ContactPreview() {
     <section className="border-t border-ink/10 bg-ivory" aria-labelledby="contact-title">
       <div className="grid lg:grid-cols-2">
         <div className="container-x py-24 md:py-32 lg:mr-0 lg:max-w-[660px] lg:pr-16">
-          <SectionHeader index="11" eyebrow={t.home.contact.eyebrow} title={<span id="contact-title">{t.home.contact.title}</span>} />
+          <SectionHeader index="10" eyebrow={t.home.contact.eyebrow} title={<span id="contact-title">{t.home.contact.title}</span>} />
           <Reveal delay={0.1} className="mt-12 space-y-8">
             <div className="flex gap-4">
               <MapPin className="mt-1 size-5 shrink-0 text-brass" strokeWidth={1.5} aria-hidden />

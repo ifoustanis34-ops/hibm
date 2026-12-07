@@ -3,7 +3,6 @@ import { Hero } from "@/components/home/Hero";
 import {
   CampusLife,
   ContactPreview,
-  Faculty,
   Infrastructures,
   KeyFigures,
   NewsPreview,
@@ -16,7 +15,7 @@ import { AdmissionsCta } from "@/components/sections/AdmissionsCta";
 import { getContent } from "@/content";
 import { getI18n } from "@/i18n/server";
 import { resolveImage } from "@/lib/media";
-import { getArticles, getKeyFigures, getPoles, getTeachers } from "@/lib/repository";
+import { getArticles, getKeyFigures, getPoles } from "@/lib/repository";
 import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -28,7 +27,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function HomePage() {
-  const [poles, figures, teachers, articles] = await Promise.all([getPoles(), getKeyFigures(), getTeachers(), getArticles()]);
+  const [poles, figures, articles] = await Promise.all([getPoles(), getKeyFigures(), getArticles()]);
   const { locale } = await getI18n();
   const { site, slots } = getContent(locale);
   const hero = resolveImage(slots.hero.path, slots.hero.label, slots.hero.alt, locale);
@@ -41,10 +40,9 @@ export default async function HomePage() {
       <PolesShowcase poles={poles} />
       <WhyHibm />
       <Infrastructures />
-      <Faculty teachers={teachers} />
       <CampusLife />
       <TutellesSection />
-      <AdmissionsCta index="09" />
+      <AdmissionsCta index="08" />
       <NewsPreview articles={articles} />
       <ContactPreview />
     </>
