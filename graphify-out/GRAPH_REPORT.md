@@ -1,17 +1,17 @@
 # Graph Report - hibm  (2026-12-07)
 
 ## Corpus Check
-- 77 files · ~2,613,893 words
+- 77 files · ~2,631,775 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: .example 1, (none) 1, .css 1)
 
 ## Summary
-- 392 nodes · 1464 edges · 14 communities (13 shown, 1 thin omitted)
+- 393 nodes · 1466 edges · 14 communities (13 shown, 1 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 3 edges (avg confidence: 0.95)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f28ada1a`
+- Built from commit: `f89c304c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -60,20 +60,20 @@
 ## Communities (14 total, 1 thin omitted)
 
 ### Community 25 - "Sections.tsx"
-Cohesion: 0.19
-Nodes (39): ActualitesPage(), generateMetadata(), InstitutPage(), NotFound(), generateMetadata(), HomePage(), VieUniversitairePage(), Hero() (+31 more)
+Cohesion: 0.18
+Nodes (40): ActualitesPage(), generateMetadata(), InstitutPage(), NotFound(), generateMetadata(), HomePage(), generateMetadata(), VieUniversitairePage() (+32 more)
 
 ### Community 30 - "config.ts"
-Cohesion: 0.10
-Nodes (34): framer-motion, lucide-react, react, ContactPage(), ease, LanguageSwitcher(), remember(), ease (+26 more)
+Cohesion: 0.11
+Nodes (32): framer-motion, react, ContactPage(), generateMetadata(), ease, LanguageSwitcher(), remember(), ease (+24 more)
 
 ### Community 36 - "format"
-Cohesion: 0.17
+Cohesion: 0.16
 Nodes (30): generateMetadata(), InscriptionPage(), AdmissionsPage(), generateMetadata(), FormationsPage(), generateMetadata(), generateStaticParams(), PolePage() (+22 more)
 
 ### Community 42 - "[slug]/page.tsx"
-Cohesion: 0.13
-Nodes (25): nextConfig, next, generateMetadata(), ArticlePage(), dynamicParams, generateMetadata(), generateStaticParams(), generateMetadata() (+17 more)
+Cohesion: 0.11
+Nodes (29): nextConfig, lucide-react, next, generateMetadata(), ArticlePage(), dynamicParams, generateMetadata(), generateStaticParams() (+21 more)
 
 ### Community 43 - "package.json"
 Cohesion: 0.05
@@ -81,7 +81,7 @@ Nodes (37): dependencies, framer-motion, lucide-react, next, react, react-dom, s
 
 ### Community 45 - "repository.ts"
 Cohesion: 0.07
-Nodes (38): API publique attendue (lecture seule, sans authentification), mapsLink, admissions, articleCategories, articles, fees, buildEnglish(), Content (+30 more)
+Nodes (39): API publique attendue (lecture seule, sans authentification), FormationsExplorer(), normalize(), admissions, articleCategories, articles, fees, buildEnglish() (+31 more)
 
 ### Community 55 - "compilerOptions"
 Cohesion: 0.11
@@ -100,8 +100,8 @@ Cohesion: 0.13
 Nodes (22): hits, POST(), ease, FieldError(), InscriptionForm(), submit(), Option, Result (+14 more)
 
 ### Community 79 - "layout.tsx"
-Cohesion: 0.12
-Nodes (22): hits, POST(), dynamicParams, garamond, generateMetadata(), manrope, RootLayout(), viewport (+14 more)
+Cohesion: 0.13
+Nodes (19): hits, POST(), dynamicParams, garamond, generateMetadata(), manrope, RootLayout(), viewport (+11 more)
 
 ### Community 94 - "content/en.ts"
 Cohesion: 0.12
@@ -120,16 +120,16 @@ Nodes (3): config, preferred(), proxy()
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `next` connect `[slug]/page.tsx` to `proxy.ts`, `format`, `package.json`, `repository.ts`, `InscriptionForm.tsx`, `layout.tsx`, `Sections.tsx`, `config.ts`?**
-  _High betweenness centrality (0.137) - this node is a cross-community bridge._
+  _High betweenness centrality (0.136) - this node is a cross-community bridge._
 - **What connects `react-dom`, `@tailwindcss/postcss`, `@types/node` to the rest of the system?**
   _7 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `config.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.10105580693815988 - nodes in this community are weakly interconnected._
-- **Why does `lucide-react` connect `config.ts` to `format`, `[slug]/page.tsx`, `package.json`, `repository.ts`, `InscriptionForm.tsx`, `layout.tsx`, `Sections.tsx`?**
+  _Cohesion score 0.10531400966183575 - nodes in this community are weakly interconnected._
+- **Why does `lucide-react` connect `[slug]/page.tsx` to `format`, `package.json`, `repository.ts`, `InscriptionForm.tsx`, `layout.tsx`, `Sections.tsx`, `config.ts`?**
   _High betweenness centrality (0.043) - this node is a cross-community bridge._
 - **Should `[slug]/page.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.1329268292682927 - nodes in this community are weakly interconnected._
-- **Why does `getI18n()` connect `Sections.tsx` to `format`, `[slug]/page.tsx`, `repository.ts`, `layout.tsx`, `config.ts`?**
+  _Cohesion score 0.11058823529411765 - nodes in this community are weakly interconnected._
+- **Why does `getI18n()` connect `Sections.tsx` to `[slug]/page.tsx`, `format`, `config.ts`, `layout.tsx`?**
   _High betweenness centrality (0.037) - this node is a cross-community bridge._
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.047619047619047616 - nodes in this community are weakly interconnected._

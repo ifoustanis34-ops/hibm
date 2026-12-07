@@ -32,7 +32,7 @@ export const site = {
      */
     coordinates: null as { lat: number; lng: number } | null,
   },
-  phones: ["+237 696 64 32 25"],
+  phones: ["+237 696 64 32 25", "+237 652 41 16 21", "+237 691 35 49 88", "+237 694 38 46 01"],
   /** Numéro utilisé pour le bouton WhatsApp. À confirmer par l'établissement. */
   whatsapp: "+237 696 64 32 25",
   email: "HIBM@gmail.com",

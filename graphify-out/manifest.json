@@ -54,9 +54,9 @@
     "semantic_hash": ""
   },
   "src/components/home/Sections.tsx": {
-    "mtime": 1796656146.4925992,
-    "seen": 1796656211.0539691,
-    "ast_hash": "7ef1edfa545cb84ad0e188c316fa1fdb",
+    "mtime": 1796658799.4621274,
+    "seen": 1796663640.64865,
+    "ast_hash": "1734dbe797ff3ba57f60a6076963c01e",
     "semantic_hash": ""
   },
   "src/components/layout/Footer.tsx": {
@@ -126,9 +126,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/PersonCard.tsx": {
-    "mtime": 1796547755.151284,
-    "seen": 1796548981.6831408,
-    "ast_hash": "3386423ee2a3348516537b66908e878c",
+    "mtime": 1796663553.815566,
+    "seen": 1796663640.6486852,
+    "ast_hash": "3ee04c5e8b6e5926ed4d0bc6cb8d0cd0",
     "semantic_hash": ""
   },
   "src/components/sections/ShareButtons.tsx": {
@@ -156,9 +156,9 @@
     "semantic_hash": ""
   },
   "src/components/ui/Counter.tsx": {
-    "mtime": 1796396329.954063,
-    "seen": 1796396902.5438833,
-    "ast_hash": "e287d8014e14bf1217264ee02ab91000",
+    "mtime": 1796662449.5182278,
+    "seen": 1796663640.6486952,
+    "ast_hash": "d321dad0c94d1ff37c991ab2c5788656",
     "semantic_hash": ""
   },
   "src/components/ui/Gallery.tsx": {
@@ -210,9 +210,9 @@
     "semantic_hash": ""
   },
   "src/content/media.ts": {
-    "mtime": 1796655020.0259988,
-    "seen": 1796655329.762577,
-    "ast_hash": "1bd4bb129a7992f7dfa59b52ac653e42",
+    "mtime": 1796658799.4466228,
+    "seen": 1796663640.648718,
+    "ast_hash": "4dae5a175928c0a3fcff426a21b9cdf7",
     "semantic_hash": ""
   },
   "src/content/poles.ts": {
@@ -222,9 +222,9 @@
     "semantic_hash": ""
   },
   "src/content/site.ts": {
-    "mtime": 1796547563.7303648,
-    "seen": 1796548981.6832006,
-    "ast_hash": "7f70a267468ed28eda0011d309d10a9c",
+    "mtime": 1796663454.272801,
+    "seen": 1796663640.6487215,
+    "ast_hash": "0631d5ae9975ccb2e7995c916fb72c3d",
     "semantic_hash": ""
   },
   "src/content/types.ts": {
@@ -378,9 +378,9 @@
     "semantic_hash": ""
   },
   "src/app/[lang]/institut/page.tsx": {
-    "mtime": 1796548211.6083312,
-    "seen": 1796548981.6830559,
-    "ast_hash": "61425abc8c6f8d5184f1bb587c0bc455",
+    "mtime": 1796663553.8158991,
+    "seen": 1796663640.648623,
+    "ast_hash": "a2d1cd4640c72b8c5698d98152518018",
     "semantic_hash": ""
   },
   "src/app/[lang]/layout.tsx": {
@@ -414,15 +414,15 @@
     "semantic_hash": ""
   },
   "src/content/en.ts": {
-    "mtime": 1796655020.0262718,
-    "seen": 1796655329.7625692,
-    "ast_hash": "cd883fec65ace135deb65908ac2750e7",
+    "mtime": 1796663466.5376816,
+    "seen": 1796663640.6487129,
+    "ast_hash": "725d4d36f9647481a13db59737a73af7",
     "semantic_hash": ""
   },
   "src/content/index.ts": {
-    "mtime": 1796547534.4542828,
-    "seen": 1796548981.6831915,
-    "ast_hash": "4d446cdac056bacc4dcd3b89e2d71a4c",
+    "mtime": 1796663466.5380516,
+    "seen": 1796663640.6487164,
+    "ast_hash": "5d4885593d78df959ca5fe459b74d598",
     "semantic_hash": ""
   },
   "src/i18n/client.tsx": {
@@ -648,9 +648,9 @@
     "semantic_hash": ""
   },
   "public/images/actualites/sept-poles-de-formation.jpg": {
-    "mtime": 1796654991.9049633,
-    "seen": 1796655329.7626834,
-    "ast_hash": "b0a079aef32f7865952c93722540f39b",
+    "mtime": 1796659000.274012,
+    "seen": 1796663640.6488187,
+    "ast_hash": "94dd6f278c003473f8aeee635f5edc53",
     "semantic_hash": ""
   },
   "public/images/campus/acces.jpg": {
@@ -687,12 +687,6 @@
     "mtime": 1796654989.1388314,
     "seen": 1796655329.762694,
     "ast_hash": "d00fa7de1eba1670a30898d64a22d2cc",
-    "semantic_hash": ""
-  },
-  "public/images/campus/presentation.jpg": {
-    "mtime": 1796654989.1028297,
-    "seen": 1796655329.762695,
-    "ast_hash": "b0a079aef32f7865952c93722540f39b",
     "semantic_hash": ""
   },
   "public/images/campus/salle-informatique.jpg": {
@@ -768,9 +762,9 @@
     "semantic_hash": ""
   },
   "public/images/galerie/etudiants-1.jpg": {
-    "mtime": 1796654992.3319838,
-    "seen": 1796655329.7627196,
-    "ast_hash": "b0a079aef32f7865952c93722540f39b",
+    "mtime": 1796659000.248011,
+    "seen": 1796663640.6488771,
+    "ast_hash": "94dd6f278c003473f8aeee635f5edc53",
     "semantic_hash": ""
   },
   "public/images/galerie/etudiants-2.jpg": {
@@ -849,6 +843,30 @@
     "mtime": 1796654999.3633208,
     "seen": 1796655329.76274,
     "ast_hash": "db55dc84ccf09d2287b093d0916cc83c",
+    "semantic_hash": ""
+  },
+  "pro/WhatsApp Image 2026-12-07 at 18.02.36.jpeg": {
+    "mtime": 1796662978.8154058,
+    "seen": 1796663640.6488101,
+    "ast_hash": "f9b03414418c6443bdf4e8c99d89978a",
+    "semantic_hash": ""
+  },
+  "public/images/campus/presentation-etudiants.jpg": {
+    "mtime": 1796658756.4495609,
+    "seen": 1796663640.6488316,
+    "ast_hash": "94dd6f278c003473f8aeee635f5edc53",
+    "semantic_hash": ""
+  },
+  "public/images/direction/promoteur.jpg": {
+    "mtime": 1796663050.988863,
+    "seen": 1796663640.6488466,
+    "ast_hash": "c9dd6806ae591cd5f56e783dba42cd07",
+    "semantic_hash": ""
+  },
+  "salles/WhatsApp Image 2026-12-07 at 16.38.49.jpeg": {
+    "mtime": 1796658615.3339982,
+    "seen": 1796663640.6489058,
+    "ast_hash": "79ef4a0b84a872b89d5fe48338ee6b27",
     "semantic_hash": ""
   }
 }
