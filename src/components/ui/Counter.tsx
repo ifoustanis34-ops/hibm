@@ -5,7 +5,9 @@ import { useEffect, useRef, useState } from "react";
 
 export function Counter({ value, suffix = "", duration = 1.8 }: { value: number; suffix?: string; duration?: number }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true, margin: "-80px" });
+  // Marge uniquement en bas : une marge latérale excluait les chiffres de la
+  // colonne de gauche sur mobile (ils restaient bloqués à 0).
+  const inView = useInView(ref, { once: true, margin: "0px 0px -80px 0px" });
   const reduce = useReducedMotion();
   // Valeur réelle au rendu serveur (SEO, sans JavaScript) ; remise à zéro
   // côté client avant l'animation, uniquement si le mouvement est autorisé.
@@ -33,7 +35,7 @@ export function Counter({ value, suffix = "", duration = 1.8 }: { value: number;
   return (
     <span ref={ref} aria-label={`${value}${suffix}`}>
       <span aria-hidden>
-        {new Intl.NumberFormat("fr-FR").format(display)}
+        {new Intl.NumberFormat("fr-FR").format(display).replace(/\s/g, "\u00a0")}
         {suffix}
       </span>
     </span>
