@@ -135,8 +135,12 @@ export const advantages = [
 ] as const;
 
 /**
- * Textes institutionnels officiels.
- * null = texte à transmettre par l'établissement. Ne pas rédiger à sa place.
+ * Textes institutionnels.
+ * Noms du Promoteur et du Directeur Général : transmis par l'établissement (07/12/2026).
+ * TEXTES PROVISOIRES (historique, vision, mission, valeurs, objectifs, message du Promoteur) :
+ * rédigés à la demande de l'établissement à partir de la brochure 2026-2027, en attendant
+ * les textes définitifs validés par le Promoteur. Ils ne contiennent aucun fait inventé
+ * (dates, chiffres, diplômes) : remplacez-les dès réception de la version officielle.
  */
 export const institution = {
   /** Présentation de l'établissement — brochure 2026-2027. */
@@ -145,25 +149,37 @@ export const institution = {
     "Implanté au cœur du quartier Mendong à Yaoundé, HIBM s’est donné pour mission de former une nouvelle génération de cadres, de techniciens supérieurs, d’ingénieurs et d’entrepreneurs immédiatement opérationnels.",
   ],
   commitments: ["Proximité", "Rigueur académique", "Pédagogie pratique", "Accompagnement personnalisé"],
-  history: null as string | null,
-  vision: null as string | null,
-  mission: null as string | null,
-  /** Devise inscrite sur le logo officiel. Textes explicatifs à transmettre. */
+  history:
+    "Encadré depuis le 14 septembre 2016 par l’arrêté N° 10-0831/MINESEP/DDES/ESUP, l’Institut Universitaire HIBM s’est développé au cœur du quartier Mendong, à Yaoundé. L’arrêté N° 25-04788L/MINESUP/SG/DDES/ESUP/SDA/NMP du 10 juin 2025 est venu renforcer ce cadre. Pour l’année académique 2026 – 2027, l’Institut propose sept pôles de formation, de la Capacité en Droit au Master Professionnel, sous la tutelle académique de quatre universités d’État." as string | null,
+  vision:
+    "Devenir une référence de la formation professionnelle supérieure au Cameroun, reconnue pour l’employabilité de ses diplômés, la rigueur de ses enseignements et son ouverture bilingue." as string | null,
+  mission:
+    "Former des cadres, des techniciens supérieurs, des ingénieurs et des entrepreneurs immédiatement opérationnels, en alliant un savoir académique rigoureux à une maîtrise concrète des réalités du terrain." as string | null,
+  /** Devise inscrite sur le logo officiel. */
   values: [
-    { title: "Innovation", text: "" },
-    { title: "Intégrité", text: "" },
-    { title: "Succès", text: "" },
+    { title: "Innovation", text: "Des programmes et des méthodes pédagogiques qui évoluent avec les métiers et les technologies." },
+    { title: "Intégrité", text: "Rigueur, honnêteté et respect dans l’enseignement, l’évaluation et la vie de l’Institut." },
+    { title: "Succès", text: "La réussite de chaque étudiant, aux examens comme dans sa vie professionnelle." },
   ] as { title: string; text: string }[],
-  objectives: [] as string[],
+  objectives: [
+    "Offrir des formations professionnalisantes, de la Capacité au Master, en français et en anglais.",
+    "Accompagner chaque étudiant de manière personnalisée, de l’orientation à l’insertion professionnelle.",
+    "Privilégier la pratique : travaux dirigés, études de cas, ateliers techniques et stages en entreprise.",
+    "Rendre les études accessibles grâce aux cours du jour et du soir et aux solutions de financement avec MCD S.A.",
+  ] as string[],
   promoter: {
-    name: null as string | null,
+    name: "Dr ZANGUE Edouard" as string | null,
     title: "Promoteur" as string | null,
-    message: null as string | null,
+    /** Paragraphes séparés par une ligne vide ; le premier est mis en exergue. */
+    message: `Chers étudiants, chers parents, à l’Institut Universitaire HIBM, nous sommes convaincus que la réussite professionnelle naît de la rencontre entre un savoir rigoureux et la maîtrise du terrain.
+
+C’est pourquoi nous avons bâti, à Mendong, un établissement à taille humaine, où chaque étudiant est suivi, encouragé et préparé au monde du travail. Que vous visiez un BTS / HND, une Licence ou un Master Professionnel, vous trouverez à HIBM des enseignants engagés, une pédagogie pratique et un environnement propice à l’excellence.
+
+Notre devise — Innovation, Intégrité, Succès — guide chacune de nos actions. Je vous souhaite la bienvenue et une pleine réussite dans votre parcours.` as string | null,
     image: "/images/direction/promoteur",
   },
   administration: [
-    { id: "direction-1", name: null, role: null, specialty: null, bio: null, image: "/images/direction/responsable-1" },
-    { id: "direction-2", name: null, role: null, specialty: null, bio: null, image: "/images/direction/responsable-2" },
-    { id: "direction-3", name: null, role: null, specialty: null, bio: null, image: "/images/direction/responsable-3" },
-  ],
+    { id: "promoteur", name: "Dr ZANGUE Edouard", role: "Promoteur", specialty: null, bio: null, image: "/images/direction/promoteur" },
+    { id: "directeur-general", name: "YEMELE Christian", role: "Directeur Général", specialty: null, bio: null, image: "/images/direction/directeur-general" },
+  ] as { id: string; name: string | null; role: string | null; specialty: string | null; bio: string | null; image: string }[],
 };

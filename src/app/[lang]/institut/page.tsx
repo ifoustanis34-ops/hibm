@@ -166,7 +166,19 @@ export default async function InstitutPage() {
                 “
               </p>
               {promoter.message ? (
-                <blockquote className="font-display text-[clamp(1.6rem,2.6vw,2.4rem)] leading-[1.3]">{promoter.message}</blockquote>
+                <blockquote>
+                  {promoter.message.split(/\n\s*\n/).map((para, i) =>
+                    i === 0 ? (
+                      <p key={i} className="font-display text-[clamp(1.5rem,2.3vw,2.1rem)] leading-[1.3]">
+                        {para}
+                      </p>
+                    ) : (
+                      <p key={i} className="mt-6 text-[1.05rem] leading-[1.8] text-white/75">
+                        {para}
+                      </p>
+                    ),
+                  )}
+                </blockquote>
               ) : (
                 <Pending tone="dark">{I.promoterPending}</Pending>
               )}
@@ -185,10 +197,10 @@ export default async function InstitutPage() {
       <section className="py-24 md:py-32">
         <div className="container-x">
           <SectionHeader eyebrow={I.adminEyebrow} title={I.adminTitle} />
-          <ul className="mt-14 grid grid-cols-2 gap-5 md:grid-cols-3">
+          <ul className="mt-14 grid max-w-4xl grid-cols-2 gap-5 md:gap-10">
             {institution.administration.map((p, i) => (
               <Reveal as="li" key={p.id} delay={i * 0.08}>
-                <PersonCard person={p} fallbackLabel={I.adminFallback} />
+                <PersonCard person={p} fallbackLabel={I.adminFallback} monogram />
               </Reveal>
             ))}
           </ul>

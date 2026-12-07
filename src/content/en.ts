@@ -72,7 +72,31 @@ export const enInstitution = {
   ],
   commitments: ["Proximity", "Academic rigour", "Hands-on teaching", "Personalised support"],
   values: ["Innovation", "Integrity", "Success"],
+  valueTexts: [
+    "Programmes and teaching methods that evolve with professions and technologies.",
+    "Rigour, honesty and respect in teaching, assessment and Institute life.",
+    "The success of every student, in examinations and in their professional life.",
+  ],
   promoterTitle: "Promoter",
+  // Textes provisoires (voir src/content/site.ts) : à remplacer par la traduction des textes officiels.
+  history:
+    "Governed since 14 September 2016 by Order No. 10-0831/MINESEP/DDES/ESUP, HIBM University Institute has grown in the heart of the Mendong neighbourhood in Yaoundé. Order No. 25-04788L/MINESUP/SG/DDES/ESUP/SDA/NMP of 10 June 2025 further strengthened this framework. For the 2026 – 2027 academic year, the Institute offers seven schools of study, from the Capacité en Droit to the Professional Master’s Degree, under the academic supervision of four state universities.",
+  vision:
+    "To become a benchmark for higher professional education in Cameroon, recognised for the employability of its graduates, the rigour of its teaching and its bilingual outlook.",
+  mission:
+    "To train managers, senior technicians, engineers and entrepreneurs who are operational from day one, combining rigorous academic knowledge with a practical command of real-world realities.",
+  objectives: [
+    "Offer career-focused programmes, from the Capacité to the Master’s Degree, in French and English.",
+    "Provide personalised support to every student, from guidance to professional integration.",
+    "Prioritise practice: tutorials, case studies, technical workshops and work placements.",
+    "Make studies accessible through day and evening classes and financing solutions with MCD S.A.",
+  ],
+  promoterMessage: `Dear students, dear parents, at HIBM University Institute we are convinced that professional success is born where rigorous knowledge meets a practical command of the field.
+
+That is why we have built, in Mendong, an institution on a human scale, where every student is followed, encouraged and prepared for the world of work. Whether you are aiming for a BTS / HND, a Bachelor’s or a Professional Master’s Degree, you will find at HIBM committed lecturers, hands-on teaching and an environment that fosters excellence.
+
+Our motto — Innovation, Integrity, Success — guides everything we do. I welcome you and wish you every success in your studies.`,
+  roles: { Promoteur: "Promoter", "Directeur Général": "Director General" } as Record<string, string>,
 };
 
 type PoleEn = { name: string; shortName: string; summary: string; specialties: Record<string, { name: string; group?: string }> };
