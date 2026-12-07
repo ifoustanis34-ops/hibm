@@ -222,9 +222,9 @@
     "semantic_hash": ""
   },
   "src/content/site.ts": {
-    "mtime": 1796663454.272801,
-    "seen": 1796663640.6487215,
-    "ast_hash": "0631d5ae9975ccb2e7995c916fb72c3d",
+    "mtime": 1796679816.7336073,
+    "seen": 1796679881.80139,
+    "ast_hash": "33b5e6fe792edb9a2ff381b3c4392cba",
     "semantic_hash": ""
   },
   "src/content/types.ts": {
@@ -845,12 +845,6 @@
     "ast_hash": "db55dc84ccf09d2287b093d0916cc83c",
     "semantic_hash": ""
   },
-  "pro/WhatsApp Image 2026-12-07 at 18.02.36.jpeg": {
-    "mtime": 1796662978.8154058,
-    "seen": 1796663640.6488101,
-    "ast_hash": "f9b03414418c6443bdf4e8c99d89978a",
-    "semantic_hash": ""
-  },
   "public/images/campus/presentation-etudiants.jpg": {
     "mtime": 1796658756.4495609,
     "seen": 1796663640.6488316,
@@ -858,15 +852,33 @@
     "semantic_hash": ""
   },
   "public/images/direction/promoteur.jpg": {
-    "mtime": 1796663050.988863,
-    "seen": 1796663640.6488466,
-    "ast_hash": "c9dd6806ae591cd5f56e783dba42cd07",
+    "mtime": 1796679816.7058082,
+    "seen": 1796679881.8015296,
+    "ast_hash": "99fa803cdd7b8f92ca2b65855beb1c6c",
     "semantic_hash": ""
   },
   "salles/WhatsApp Image 2026-12-07 at 16.38.49.jpeg": {
     "mtime": 1796658615.3339982,
     "seen": 1796663640.6489058,
     "ast_hash": "79ef4a0b84a872b89d5fe48338ee6b27",
+    "semantic_hash": ""
+  },
+  "di/WhatsApp Image 2026-12-07 at 18.34.13.jpeg": {
+    "mtime": 1796679627.6417382,
+    "seen": 1796679881.8014898,
+    "ast_hash": "f03cd4f7d05ae68149bdaa1e16721ffe",
+    "semantic_hash": ""
+  },
+  "pro/WhatsApp Image 2026-12-07 at 22.39.51.jpeg": {
+    "mtime": 1796679676.3263786,
+    "seen": 1796679881.8014944,
+    "ast_hash": "3a5b1341b0024d829e0112fef2c17344",
+    "semantic_hash": ""
+  },
+  "public/images/direction/directeur-general.jpg": {
+    "mtime": 1796679816.7198086,
+    "seen": 1796679881.801527,
+    "ast_hash": "e65903c9fe01dca8884bfdfae5104a53",
     "semantic_hash": ""
   }
 }
