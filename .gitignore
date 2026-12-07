@@ -5,12 +5,6 @@ out
 next-env.d.ts
 .env*.local
 
-# Sources de travail locales (non publiées) : originaux photo avec métadonnées, captures, graphe
-/batiment/
+# Page WhatsApp Business enregistrée : contient des conversations et numéros de tiers (non publiée)
 /logo/
-/log/
-/face/
-/salles/
-/photo/
-/graphify-out/
 .env
