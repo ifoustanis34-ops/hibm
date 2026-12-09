@@ -22,6 +22,9 @@ const garamond = EB_Garamond({
   display: "swap",
 });
 
+/** Code fourni par Google Search Console (balise meta « google-site-verification »). */
+const GOOGLE_SITE_VERIFICATION = "WIiRN3qYN-tgrLLlErK_50IC_wUtkVWVCHVVq3YG_Fw";
+
 export const dynamicParams = false;
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -43,7 +46,8 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     alternates: { languages: languageAlternates("/") },
     openGraph: { siteName: site.name, locale: localeNames[lang].og, type: "website" },
     robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
-    verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
+    // Validation Google Search Console (propriété https://hibm-university.com/). Ne pas supprimer : Google la revérifie.
+    verification: { google: process.env.GOOGLE_SITE_VERIFICATION || GOOGLE_SITE_VERIFICATION },
   };
 }
 
