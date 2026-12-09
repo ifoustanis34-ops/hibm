@@ -33,8 +33,8 @@ export const site = {
     coordinates: null as { lat: number; lng: number } | null,
   },
   phones: ["+237 696 64 32 25", "+237 652 41 16 21", "+237 691 35 49 88", "+237 694 38 46 01"],
-  /** Numéro des boutons WhatsApp (bouton flottant, contact, pied de page, formulaires) — choisi par l'établissement le 09/12/2026. */
-  whatsapp: "+237 691 35 49 88",
+  /** Numéro des boutons WhatsApp (bouton flottant, contact, pied de page, formulaires) — choisi par l’établissement (696 64 32 25, rétabli le 09/12/2026). */
+  whatsapp: "+237 696 64 32 25",
   email: "HIBM@gmail.com",
   /** Réseaux sociaux officiels : à renseigner (laisser vide masque les liens). */
   social: {} as Partial<Record<"facebook" | "linkedin" | "instagram" | "youtube", string>>,
