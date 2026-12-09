@@ -21,7 +21,7 @@ concernés affichent un espace réservé ou une mention « contenu à transmettr
 |---|---|
 | Logo haute définition (SVG ou PNG ≥ 1000 px, fond transparent) — l'actuel fait 231 × 252 px | remplacer `public/images/logo/logo.jpg` par `logo.svg`/`logo.png` |
 | Logo pour fond sombre (facultatif) | `public/images/logo/logo-blanc.png` |
-| Favicon (facultatif, PNG carré) | `public/images/logo/favicon.png` |
+| Icônes du site (onglet, Google, téléphones) | `src/app/favicon.ico`, `src/app/icon.png`, `src/app/apple-icon.png` |
 | Présentation, objectifs et débouchés de chaque spécialité (la liste des 52 spécialités est intégrée) | `src/content/poles.ts` |
 | Frais de scolarité Licence et Master (seule la grille BTS / HND est publiée) | `src/content/fees.ts` |
 | Historique, vision, mission, valeurs, objectifs, message et nom du Promoteur | `src/content/site.ts` → `institution` |
@@ -64,7 +64,7 @@ src/
   app/
     [lang]/            pages (accueil, institut, formations, admissions, vie-universitaire, actualites, contact), une seule fois pour les deux langues
     api/contact/       réception du formulaire (validation, anti-robots, limitation de débit)
-    sitemap.ts robots.ts manifest.ts icon.tsx
+    sitemap.ts robots.ts manifest.ts favicon.ico icon.png apple-icon.png
   components/
     layout/            Navbar, Footer, Logo, PageHero
     home/              Hero + sections de l'accueil
