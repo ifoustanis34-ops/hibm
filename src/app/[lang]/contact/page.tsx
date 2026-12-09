@@ -17,7 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata({
     locale,
     title: t.contact.metaTitle,
-    description: format(t.contact.metaDescription, { phones: site.phones.join(" · ") }),
+    description: format(t.contact.metaDescription, { phone: site.phones[0] }),
     path: "/contact",
   });
 }

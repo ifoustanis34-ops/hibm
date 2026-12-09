@@ -14,7 +14,7 @@ import { getI18n } from "@/i18n/server";
 import { findImage, resolveImage } from "@/lib/media";
 import { formatDate } from "@/lib/cn";
 import { getArticle, getArticles } from "@/lib/repository";
-import { pageMetadata, siteUrl } from "@/lib/seo";
+import { ORG_ID, pageMetadata, siteUrl } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -62,8 +62,9 @@ export default async function ArticlePage({ params }: PageProps<"/[lang]/actuali
           inLanguage: locale,
           mainEntityOfPage: url,
           ...(cover.src ? { image: `${siteUrl}${cover.src}` } : {}),
-          author: { "@type": "Organization", name: site.name },
-          publisher: { "@type": "Organization", name: site.name },
+          dateModified: article.publishedAt,
+          author: { "@type": "Organization", "@id": ORG_ID, name: site.name, url: `${siteUrl}/` },
+          publisher: { "@type": "Organization", "@id": ORG_ID, name: site.name, logo: { "@type": "ImageObject", url: `${siteUrl}/images/logo/logo.jpg` } },
         }}
       />
       <header className="bg-ink pb-24 pt-36 text-white md:pb-32 md:pt-44">

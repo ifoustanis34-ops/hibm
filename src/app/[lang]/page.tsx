@@ -16,7 +16,8 @@ import { getContent } from "@/content";
 import { getI18n } from "@/i18n/server";
 import { resolveImage } from "@/lib/media";
 import { getArticles, getKeyFigures, getPoles } from "@/lib/repository";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, websiteJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/ui/JsonLd";
 
 export async function generateMetadata(): Promise<Metadata> {
   const { locale, t } = await getI18n();
@@ -34,6 +35,7 @@ export default async function HomePage() {
 
   return (
     <>
+      <JsonLd data={websiteJsonLd(locale)} />
       <Hero image={hero} name={site.name} promise={site.promise} place={`${site.address.district} — ${site.address.city}`} />
       <Presentation />
       <KeyFigures figures={figures} />

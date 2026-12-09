@@ -38,19 +38,22 @@ export function Hero({ image, name, promise, place }: { image: ImageAsset; name:
       </div>
 
       <motion.div style={{ opacity: fade }} className="container-x relative flex flex-1 flex-col justify-end pb-28 pt-40 md:pb-32">
-        <motion.p
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, ease, delay: 0.2 }}
-          className="eyebrow flex items-center gap-4 text-brass-soft"
-        >
-          <span className="h-px w-10 bg-brass-soft" aria-hidden />
-          {name}
-        </motion.p>
-
-        <h1 id="hero-title" className="display mt-8 text-[clamp(2.9rem,6.6vw,6.6rem)]">
-          <RevealWords immediate delay={0.35} text={t.home.hero.titleA} className="block" />
-          <RevealWords immediate delay={0.65} text={t.home.hero.titleB} className="block italic text-brass-soft" />
+        {/* H1 = nom de l'établissement (affiché en surtitre) + accroche : signal principal pour « Institut Universitaire HIBM ». */}
+        <h1 id="hero-title">
+          <motion.span
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.9, ease, delay: 0.2 }}
+            className="eyebrow flex items-center gap-4 text-brass-soft"
+          >
+            <span className="h-px w-10 bg-brass-soft" aria-hidden />
+            {name}
+            <span className="sr-only"> — </span>
+          </motion.span>
+          <span className="display mt-8 block text-[clamp(2.9rem,6.6vw,6.6rem)]">
+            <RevealWords immediate delay={0.35} text={t.home.hero.titleA} className="block" />{" "}
+            <RevealWords immediate delay={0.65} text={t.home.hero.titleB} className="block italic text-brass-soft" />
+          </span>
         </h1>
 
         <div className="mt-10 grid gap-10 md:grid-cols-[minmax(0,34rem)_1fr] md:items-end">

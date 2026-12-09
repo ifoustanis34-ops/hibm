@@ -119,11 +119,12 @@ Avec `API_URL`, il la transmet à `POST /api/public/contact` (voir `docs/ARCHITE
 
 ## SEO
 
-Métadonnées par page, Open Graph, `sitemap.xml`, `robots.txt`, données structurées (CollegeOrUniversity,
+Métadonnées par page, Open Graph, `sitemap.xml`, `robots.txt`, données structurées (CollegeOrUniversity, WebSite,
 BreadcrumbList, NewsArticle, Course), URL propres, versions française et anglaise liées (hreflang).
-- **Google Search Console** : renseignez `GOOGLE_SITE_VERIFICATION`, puis soumettez `/sitemap.xml`.
-- **Google Business Profile** : créez la fiche avec exactement la même adresse et les mêmes téléphones que le site
-  (cohérence NAP), et liez-la au domaine.
+Guide complet (règles à respecter, Search Console, Google Business Profile, liens entrants) : `docs/SEO.md`.
+
+Production derrière Nginx : `src/proxy.ts` réécrit les adresses françaises vers le serveur Next local
+(`127.0.0.1:<port>`, ou `INTERNAL_ORIGIN` s'il est défini) et redirige `/fr/...` vers l'adresse sans préfixe.
 
 ## Backend et administration
 

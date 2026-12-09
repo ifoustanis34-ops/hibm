@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   const t = getDictionary(lang);
   return {
     metadataBase: new URL(siteUrl),
-    title: { default: format(t.meta.defaultTitle, { name: site.name, fullName: site.fullName }), template: `%s · ${site.name}` },
+    title: { default: format(t.meta.defaultTitle, { name: site.name, fullName: site.fullName }), template: t.meta.titleTemplate },
     description: t.meta.description,
     keywords: t.meta.keywords,
     applicationName: site.name,
@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     formatDetection: { telephone: true, email: true, address: true },
     alternates: { languages: languageAlternates("/") },
     openGraph: { siteName: site.name, locale: localeNames[lang].og, type: "website" },
-    robots: { index: true, follow: true },
+    robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
     verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
   };
 }

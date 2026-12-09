@@ -12,7 +12,7 @@ import { formatFcfa, getContent, specialtyLabel } from "@/content";
 import { format, localizePath } from "@/i18n/config";
 import { getI18n } from "@/i18n/server";
 import { getFees, getPoles, getSpecialty } from "@/lib/repository";
-import { pageMetadata, siteUrl } from "@/lib/seo";
+import { ORG_ID, pageMetadata, siteUrl } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -29,10 +29,12 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/formations
   if (!data) return {};
   const { specialty: s } = data;
   const levels = s.cycles.map((id) => cycles.find((c) => c.id === id)?.name ?? id).join(", ");
+  // Titre court (BTS / HND, Licence, Master) pour rester lisible dans les résultats Google.
+  const short = s.cycles.map((id) => t.specialty.cycleShort[id] ?? id).join(", ");
   return pageMetadata({
     locale,
-    title: format(t.specialty.metaTitle, { name: specialtyLabel(s), levels }),
-    description: format(t.specialty.metaDescription, { name: specialtyLabel(s), levels, pole: data.pole.name }),
+    title: format(t.specialty.metaTitle, { name: specialtyLabel(s), levels: short }),
+    description: format(t.specialty.metaDescription, { name: specialtyLabel(s), levels }),
     path: `/formations/${pole}/${specialite}`,
   });
 }
@@ -61,9 +63,10 @@ export default async function SpecialtyPage({ params }: PageProps<"/[lang]/forma
           "@context": "https://schema.org",
           "@type": "Course",
           name: specialtyLabel(s),
-          description: `${specialtyLabel(s)} — ${offered.map((c) => c.name).join(", ")}. ${pole.name}.`,
+          description: `${specialtyLabel(s)} — ${offered.map((c) => c.name).join(", ")}. ${pole.name}. ${site.name}, ${site.address.district}, ${site.address.city}.`,
           url: `${siteUrl}${localizePath(`/formations/${pole.slug}/${s.slug}`, locale)}`,
-          provider: { "@type": "CollegeOrUniversity", name: site.name, url: siteUrl },
+          provider: { "@type": "CollegeOrUniversity", "@id": ORG_ID, name: site.name, url: `${siteUrl}/` },
+          educationalCredentialAwarded: offered.map((c) => c.name).join(", "),
           inLanguage: ["fr", "en"],
         }}
       />

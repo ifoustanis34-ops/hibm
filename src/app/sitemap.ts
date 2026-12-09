@@ -3,10 +3,18 @@ import { locales, localizePath } from "@/i18n/config";
 import { getArticles, getPoles } from "@/lib/repository";
 import { siteUrl } from "@/lib/seo";
 
-/** Plan du site bilingue : chaque page en français et en anglais, avec ses équivalents (hreflang). */
+/**
+ * Date de dernière mise à jour du contenu. À avancer lors d'une modification de contenu :
+ * une date stable (et non la date du build) garde le « lastmod » fiable pour Google.
+ */
+const CONTENT_UPDATED = new Date("2026-12-09");
+
+/**
+ * Plan du site bilingue : chaque page en français et en anglais, avec ses équivalents (hreflang).
+ * Généré à partir du contenu (pôles, spécialités, articles) : toute nouvelle page y apparaît automatiquement.
+ */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [poles, articles] = await Promise.all([getPoles("fr"), getArticles("fr")]);
-  const now = new Date();
   const pages: { path: string; priority: number; lastModified?: Date; changeFrequency?: "monthly" }[] = [
     { path: "/", priority: 1, changeFrequency: "monthly" },
     { path: "/institut", priority: 0.8, changeFrequency: "monthly" },
@@ -24,7 +32,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return pages.flatMap((p) =>
     locales.map((l) => ({
       url: url(p.path, l),
-      lastModified: p.lastModified ?? now,
+      lastModified: p.lastModified ?? CONTENT_UPDATED,
       ...(p.changeFrequency ? { changeFrequency: p.changeFrequency } : {}),
       priority: p.priority,
       alternates: { languages: Object.fromEntries(locales.map((x) => [x, url(p.path, x)])) },

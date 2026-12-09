@@ -8,9 +8,10 @@ import type { fr } from "./fr";
 
 export const en: typeof fr = {
   meta: {
-    defaultTitle: "{name} — {fullName} | Yaoundé",
+    defaultTitle: "Higher Institute of Business and Management (HIBM) | Yaoundé",
+    titleTemplate: "%s | HIBM Yaoundé",
     description:
-      "HIBM University Institute in Mendong, Yaoundé: BTS / HND, Professional Bachelor’s and Professional Master’s Degrees across seven schools of study. Bilingual teaching, day and evening classes.",
+      "HIBM University Institute (Higher Institute of Business and Management) in Mendong, Yaoundé: BTS / HND, Professional Bachelor’s and Master’s Degrees.",
     keywords: [
       "HIBM University Institute",
       "Institut Universitaire HIBM",
@@ -107,10 +108,10 @@ export const en: typeof fr = {
     messageAdmissions: "Hello HIBM, I would like some information about admissions.",
   },
   home: {
-    metaTitle: "Higher education institute in Yaoundé — BTS, Professional Bachelor’s and Master’s Degrees",
-    metaAbsoluteTitle: "HIBM University Institute — Higher education in Yaoundé | BTS, Bachelor’s, Master’s",
+    metaTitle: "HIBM University Institute in Yaoundé",
+    metaAbsoluteTitle: "Higher Institute of Business and Management (HIBM) | Yaoundé",
     metaDescription:
-      "HIBM University Institute (Higher Institute of Business and Management), Mendong, Yaoundé. Seven schools of study, from BTS / HND to the Professional Master’s Degree. Bilingual teaching, day and evening classes.",
+      "Discover HIBM University Institute in Mendong, Yaoundé, Cameroon: higher education from BTS / HND to Professional Master’s Degree, admissions, evening classes.",
     hero: {
       titleA: "Build your future.",
       titleB: "Develop your excellence.",
@@ -179,8 +180,8 @@ export const en: typeof fr = {
   news: {
     cover: "Cover image",
     read: "Read the article",
-    metaTitle: "News",
-    metaDescription: "News from HIBM University Institute in Yaoundé: programmes, admissions and life at the Institute.",
+    metaTitle: "News from HIBM University Institute",
+    metaDescription: "News from HIBM University Institute in Mendong, Yaoundé: programmes, admissions, official recognition and life at the Institute.",
     title: "The Institute’s journal.",
     intro: "Programmes, admissions and life at the Institute: HIBM’s latest publications.",
     featured: "Featured",
@@ -214,9 +215,9 @@ export const en: typeof fr = {
   },
   fees: { registration: "Registration", perYear: "/ year" },
   formations: {
-    metaTitle: "Programmes — BTS / HND, Professional Bachelor’s and Master’s Degrees in Yaoundé",
+    metaTitle: "Higher education programmes in Yaoundé",
     metaDescription:
-      "All specialisations at HIBM University Institute in Yaoundé: accounting, banking, marketing, software engineering, networks, civil engineering, electrical engineering, law, nursing, education, agriculture, hospitality. Capacité, BTS / HND, Professional Bachelor’s and Master’s Degrees.",
+      "All programmes at HIBM University Institute in Yaoundé: business, IT, engineering, law, health, education, agriculture. BTS / HND, Bachelor’s, Master’s.",
     eyebrow: "Our Academic Programmes",
     title: "The programme library.",
     intro: "Seven schools of study and more than fifty specialisations, from the Capacité to the Professional Master’s Degree. Find the programme that matches your career plans.",
@@ -239,8 +240,8 @@ export const en: typeof fr = {
     noResultText: "Try another keyword, or contact the Registry for guidance.",
   },
   pole: {
-    metaTitle: "{name} — programmes in Yaoundé",
-    metaDescription: "{name} at HIBM University Institute in Yaoundé. {summary}",
+    metaTitle: "{name} — programmes",
+    metaDescription: "{name} at HIBM University Institute (Mendong, Yaoundé). {summary}",
     label: "School {n}",
     eyebrow: "School {n} · Programmes",
     emptyTitle: "The specialisation pages for this school will be published very soon.",
@@ -256,8 +257,9 @@ export const en: typeof fr = {
     next: "Next school",
   },
   specialty: {
-    metaTitle: "{name} — {levels} in Yaoundé",
-    metaDescription: "{name} at HIBM University Institute (Mendong, Yaoundé): {levels}. {pole}. Day and evening classes, bilingual teaching.",
+    metaTitle: "{name} — {levels}",
+    metaDescription: "Study {name} at HIBM University Institute, Mendong, Yaoundé: {levels}. Day and evening classes, bilingual teaching.",
+    cycleShort: { capacite: "Capacité", "bts-hnd": "BTS / HND", "licence-pro": "Bachelor’s", "master-pro": "Master’s" } as Record<string, string>,
     presentation: "Overview",
     cyclesTitle: "Levels, admission and duration",
     objectives: "Learning objectives",
@@ -271,9 +273,9 @@ export const en: typeof fr = {
     procedure: "Admission procedure",
   },
   admissions: {
-    metaTitle: "Admissions and tuition fees 2026 – 2027",
+    metaTitle: "Admissions 2026-2027 and tuition fees",
     metaDescription:
-      "Admissions at HIBM University Institute (Yaoundé): BTS / HND, Professional Bachelor’s and Master’s Degrees, registration procedure at the Registry, required documents, registration fee of 25,000 FCFA, annual BTS / HND tuition from 200,000 to 400,000 FCFA, financing with MCD S.A.",
+      "Admissions 2026-2027 at HIBM University Institute, Yaoundé: procedure, required documents, 25,000 FCFA registration fee and BTS / HND tuition.",
     eyebrow: "Admissions 2026 – 2027",
     title: "Joining HIBM, made simple.",
     intro: "Three levels of study, a clear procedure and a Registry ready to support you at every step.",
@@ -318,9 +320,9 @@ export const en: typeof fr = {
     ready: "{count} / {total} documents ready",
   },
   inscription: {
-    metaTitle: "Online pre-registration 2026 – 2027",
+    metaTitle: "Online pre-registration 2026-2027",
     metaDescription:
-      "Prepare your application to HIBM University Institute (Yaoundé) online: three specialisations in order of preference. The official registration form is collected from the Registry on campus.",
+      "Prepare your application to HIBM University Institute in Yaoundé online: choose three specialisations. Official form collected from the campus Registry.",
     title: "Online pre-registration.",
     intro:
       "Prepare your application in a few minutes and send it to the Registry. Registration itself is completed on the official form, available directly from the Registry on the HIBM campus.",
@@ -470,9 +472,9 @@ export const en: typeof fr = {
     },
   },
   contact: {
-    metaTitle: "Contact and location — Mendong, Yaoundé",
+    metaTitle: "Contact and directions to Mendong",
     metaDescription:
-      "Contact HIBM University Institute: Yaoundé, Mendong neighbourhood, behind Camp SIC (Carrefour du Chef), just behind Collège M.C.D. Tel. {phones}.",
+      "Contact HIBM University Institute: Mendong, Yaoundé, behind Camp SIC (Carrefour du Chef), just behind Collège M.C.D. Tel. {phone}.",
     title: "Let’s talk about your future.",
     writeTitle: "Write to us",
     writeIntro: "A question about a programme, admissions or fees? The Registry will answer.",
@@ -482,9 +484,9 @@ export const en: typeof fr = {
     schedulesValue: "Day classes and evening classes.",
   },
   institut: {
-    metaTitle: "About HIBM — overview, official recognition and academic supervision",
+    metaTitle: "About HIBM University Institute",
     metaDescription:
-      "Discover HIBM University Institute in Mendong, Yaoundé: overview, official recognition by ministerial orders, and academic supervision by the Universities of Yaoundé I, Yaoundé II, Buea and Dschang.",
+      "HIBM University Institute in Mendong, Yaoundé: overview, official recognition and academic supervision by the Universities of Yaoundé I, Yaoundé II, Buea and Dschang.",
     title: "An institution dedicated to professional excellence.",
     overview: "Overview",
     leadA: "HIBM University Institute — ",
@@ -524,9 +526,9 @@ export const en: typeof fr = {
     tutellesTitle: "Under the supervision of four state universities",
   },
   vie: {
-    metaTitle: "Campus Life — students, events and activities",
+    metaTitle: "Campus life and student activities",
     metaDescription:
-      "Student life at HIBM University Institute, Yaoundé: academic activities, practical work, lectures, events, sports, ceremonies and educational visits.",
+      "Student life at HIBM University Institute, Yaoundé: practical work, lectures, events, sports, ceremonies and educational visits.",
     heroLabel: "Students on campus",
     heroAlt: "Students of HIBM University Institute",
     title: "Campus life, every day.",
