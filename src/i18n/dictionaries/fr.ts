@@ -191,6 +191,7 @@ export const fr = {
     articles: "articles",
     noResult: "Aucun article ne correspond à votre recherche.",
     back: "Toutes les actualités",
+    openFull: "ouvrir en taille réelle",
     related: "À lire aussi",
   },
   gallery: {
@@ -301,6 +302,14 @@ export const fr = {
     saveTimeStrong: "Gagnez du temps :",
     saveTime: "préparez vos informations avec la pré-inscription en ligne, puis retirez la fiche officielle au secrétariat.",
     preRegistration: "Pré-inscription en ligne",
+    brochureEyebrow: "Brochure 2026 – 2027",
+    brochureTitle: "La brochure de la rentrée",
+    brochureIntro: "Filières, cycles, conditions d’accès et composition du dossier, tels que présentés dans la brochure de la rentrée 2026-2027.",
+    brochureOpen: "Ouvrir en taille réelle",
+    brochureAlts: [
+      "Brochure de la rentrée académique 2026-2027 de l’Institut Universitaire HIBM : filières BTS, Licences et Masters professionnels, scolarité et conditions d’accès",
+      "Brochure Higher Institute of Business and Management 2026-2027 : filières, scolarité, conditions d’accès et composition du dossier",
+    ],
     feesEyebrow: "Frais de scolarité 2026 – 2027",
     feesTitle: "Des frais lisibles, sans surprise.",
     feesIntro: "Montants repris de la brochure officielle de l’Institut.",

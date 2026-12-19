@@ -193,6 +193,7 @@ export const en: typeof fr = {
     articles: "articles",
     noResult: "No article matches your search.",
     back: "All news",
+    openFull: "open full size",
     related: "Related articles",
   },
   gallery: {
@@ -303,6 +304,14 @@ export const en: typeof fr = {
     saveTimeStrong: "Save time:",
     saveTime: "prepare your information with the online pre-registration, then collect the official form from the Registry.",
     preRegistration: "Online pre-registration",
+    brochureEyebrow: "Brochure 2026 – 2027",
+    brochureTitle: "The intake brochure",
+    brochureIntro: "Programmes, levels, entry requirements and application documents, as presented in the 2026-2027 intake brochure (in French).",
+    brochureOpen: "Open full size",
+    brochureAlts: [
+      "HIBM University Institute 2026-2027 intake brochure: BTS, Professional Bachelor’s and Master’s programmes, tuition and entry requirements",
+      "Higher Institute of Business and Management 2026-2027 brochure: programmes, tuition, entry requirements and application documents",
+    ],
     feesEyebrow: "Tuition Fees 2026 – 2027",
     feesTitle: "Clear fees, no surprises.",
     feesIntro: "Amounts taken from the Institute’s official brochure.",

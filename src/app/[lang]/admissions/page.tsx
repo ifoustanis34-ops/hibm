@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, ClipboardList, Info, ListOrdered, MessageCircleQuestion, Wallet } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
@@ -238,6 +239,28 @@ export default async function AdmissionsPage() {
               </ButtonLink>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      {/* Brochure de la rentrée (affiches officielles, image entière, clic = taille réelle) */}
+      <section className="py-24 md:py-28" aria-labelledby="brochure-title">
+        <div className="container-x">
+          <SectionHeader eyebrow={a.brochureEyebrow} title={<span id="brochure-title">{a.brochureTitle}</span>} intro={a.brochureIntro} />
+          <div className="mt-14 grid gap-8">
+            {[
+              { src: "/images/admissions/brochure-2026-2027-1.jpg", w: 1280, h: 678 },
+              { src: "/images/admissions/brochure-2026-2027-2.jpg", w: 1280, h: 905 },
+            ].map((img, i) => (
+              <Reveal key={img.src} delay={i * 0.08}>
+                <a href={img.src} target="_blank" rel="noopener" className="group block border border-ink/10 bg-white p-2 md:p-3">
+                  <Image src={img.src} alt={a.brochureAlts[i]} width={img.w} height={img.h} quality={80} sizes="(min-width:1280px) 1200px, 100vw" className="h-auto w-full" />
+                  <span className="eyebrow mt-3 inline-flex items-center gap-2 px-1 pb-1 text-muted group-hover:text-ink">
+                    {a.brochureOpen} <ArrowUpRight className="size-3.5" aria-hidden />
+                  </span>
+                </a>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </section>
 

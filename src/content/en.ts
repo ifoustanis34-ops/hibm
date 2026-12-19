@@ -331,10 +331,27 @@ export const enArticleCategories: Record<string, string> = {
 type Block =
   | { type: "p" | "h2"; text: string }
   | { type: "ul"; items: string[] }
-  | { type: "gallery"; images: { src: string; alt: string; wide?: boolean }[] };
+  | { type: "gallery"; images: { src: string; alt: string; wide?: boolean; ratio?: number }[] };
 
 /** Articles. « @documents » et « @contacts » sont remplacés dans index.ts par les listes à jour. */
 export const enArticles: Record<string, { title: string; excerpt: string; body: Block[] }> = {
+  "calendriers-hibm-2026-2027": {
+    title: "Season’s greetings: the HIBM 2026 and 2027 calendars",
+    excerpt: "HIBM University Institute wishes you happy holidays and shares its 2026 and 2027 calendars.",
+    body: [
+      {
+        type: "p",
+        text: "HIBM University Institute wishes you a merry Christmas and a happy 2027, and shares its 2026 and 2027 calendars. Click a calendar to view it full size.",
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/actualites/calendriers-hibm-2026-2027/2027", alt: "HIBM University Institute 2027 calendar with specialisations and season’s greetings", ratio: 904 / 1280 },
+          { src: "/images/actualites/calendriers-hibm-2026-2027/2026", alt: "HIBM University Institute 2026 calendar with programmes, qualifications and partners", ratio: 905 / 1280 },
+        ],
+      },
+    ],
+  },
   "seance-de-travail-tutelle-universite-yaounde-2-soa": {
     title: "2026-2027 Professional Bachelor’s and Master’s intake: working session with the University of Yaoundé II-Soa",
     excerpt:

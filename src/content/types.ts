@@ -95,7 +95,8 @@ export interface ArticleBlock {
   text?: string;
   items?: string[];
   /** Bloc « gallery » : photos réelles (chemin sans extension sous /public, texte alternatif, format paysage). */
-  images?: { src: string; alt: string; wide?: boolean }[];
+  images?: { src: string; alt: string; wide?: boolean; ratio?: number }[];
+  /* ratio : affiche l'image entière (documents, affiches) au lieu de la recadrer. */
 }
 
 export interface Article {

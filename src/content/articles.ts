@@ -12,6 +12,27 @@ export const articleCategories = ["Formations", "Institution", "Admissions", "Vi
 
 export const articles: Article[] = [
   {
+    slug: "calendriers-hibm-2026-2027",
+    title: "Joyeuses fêtes : les calendriers HIBM 2026 et 2027",
+    excerpt: "L’Institut Universitaire HIBM vous souhaite de joyeuses fêtes de fin d’année et partage ses calendriers 2026 et 2027.",
+    category: "Institution",
+    publishedAt: "2026-12-19",
+    cover: "/images/actualites/calendriers-hibm-2026-2027",
+    body: [
+      {
+        type: "p",
+        text: "L’Institut Universitaire HIBM vous souhaite un joyeux Noël et une bonne année 2027, et partage avec vous ses calendriers 2026 et 2027. Cliquez sur un calendrier pour l’afficher en taille réelle.",
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/actualites/calendriers-hibm-2026-2027/2027", alt: "Calendrier 2027 de l’Institut Universitaire HIBM avec les spécialités et les vœux de fin d’année", ratio: 904 / 1280 },
+          { src: "/images/actualites/calendriers-hibm-2026-2027/2026", alt: "Calendrier 2026 de l’Institut Universitaire HIBM avec les filières, diplômes et partenaires", ratio: 905 / 1280 },
+        ],
+      },
+    ],
+  },
+  {
     slug: "seance-de-travail-tutelle-universite-yaounde-2-soa",
     title: "Rentrée des Licences et Masters professionnels 2026-2027 : séance de travail avec l’Université de Yaoundé II-Soa",
     excerpt:

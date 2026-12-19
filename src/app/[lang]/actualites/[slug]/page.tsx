@@ -12,7 +12,7 @@ import { getContent } from "@/content";
 import { localizePath } from "@/i18n/config";
 import { getI18n } from "@/i18n/server";
 import { findImage, resolveImage } from "@/lib/media";
-import { formatDate } from "@/lib/cn";
+import { cn, formatDate } from "@/lib/cn";
 import { getArticle, getArticles } from "@/lib/repository";
 import { ORG_ID, pageMetadata, siteUrl } from "@/lib/seo";
 
@@ -107,14 +107,30 @@ export default async function ArticlePage({ params }: PageProps<"/[lang]/actuali
               <h2 key={i}>{b.text}</h2>
             ) : b.type === "gallery" ? (
               <div key={i} className="mb-8 grid grid-cols-2 gap-3 md:gap-4">
-                {b.images?.map((img) => (
-                  <Photo
-                    key={img.src}
-                    asset={resolveImage(img.src, img.alt, img.alt, locale)}
-                    sizes={img.wide ? "(min-width:1024px) 768px, 100vw" : "(min-width:1024px) 384px, 50vw"}
-                    className={img.wide ? "col-span-2 aspect-[4/3]" : "aspect-[3/4]"}
-                  />
-                ))}
+                {b.images?.map((img) => {
+                  const asset = resolveImage(img.src, img.alt, img.alt, locale);
+                  const shape = img.ratio ? "" : img.wide ? "aspect-[4/3]" : "aspect-[3/4]";
+                  const photo = (
+                    <Photo
+                      asset={asset}
+                      sizes={img.wide ? "(min-width:1024px) 768px, 100vw" : "(min-width:1024px) 384px, 50vw"}
+                      className="absolute inset-0"
+                      imgClassName={img.ratio ? "object-contain" : undefined}
+                    />
+                  );
+                  const box = cn("relative block bg-ink/5", img.wide && "col-span-2", shape);
+                  const style = img.ratio ? { aspectRatio: img.ratio } : undefined;
+                  // Clic : photo en taille réelle (utile pour lire une affiche ou un calendrier).
+                  return asset.src ? (
+                    <a key={img.src} href={asset.src} target="_blank" rel="noopener" className={cn(box, "group")} style={style} aria-label={`${img.alt} — ${t.news.openFull}`}>
+                      {photo}
+                    </a>
+                  ) : (
+                    <div key={img.src} className={box} style={style}>
+                      {photo}
+                    </div>
+                  );
+                })}
               </div>
             ) : b.type === "ul" ? (
               <ul key={i}>
