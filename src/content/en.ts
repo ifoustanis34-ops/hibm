@@ -335,6 +335,27 @@ type Block =
 
 /** Articles. « @documents » et « @contacts » sont remplacés dans index.ts par les listes à jour. */
 export const enArticles: Record<string, { title: string; excerpt: string; body: Block[] }> = {
+  "seance-de-travail-tutelle-universite-yaounde-2-soa": {
+    title: "2026-2027 Professional Bachelor’s and Master’s intake: working session with the University of Yaoundé II-Soa",
+    excerpt:
+      "HIBM University Institute held a working session with its academic supervisor, the University of Yaoundé II-Soa, ahead of the 2026-2027 intake for Professional Bachelor’s and Master’s Degrees.",
+    body: [
+      {
+        type: "p",
+        text: "HIBM University Institute held a working session with its academic supervisor, the University of Yaoundé II-Soa, ahead of the start of the 2026-2027 academic year for Professional Bachelor’s and Professional Master’s Degrees.",
+      },
+      { type: "h2", text: "Academic supervision" },
+      {
+        type: "p",
+        text: "The University of Yaoundé II is one of HIBM’s supervising universities, along with the Universities of Yaoundé I, Buea and Dschang. The full list of Professional Bachelor’s and Master’s Degrees offered is available on the Programmes page.",
+      },
+      { type: "h2", text: "In pictures" },
+      {
+        type: "gallery",
+        images: [{ src: "/images/actualites/seance-de-travail-tutelle-universite-yaounde-2-soa/2", alt: "Working session between the HIBM team and the delegation from the University of Yaoundé II-Soa", wide: true }],
+      },
+    ],
+  },
   "examens-controle-continu-comptabilite-generale-cge1": {
     title: "First-semester continuous assessment exams: General Accounting (CGE\u00a01)",
     excerpt:

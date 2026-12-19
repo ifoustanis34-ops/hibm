@@ -12,6 +12,31 @@ export const articleCategories = ["Formations", "Institution", "Admissions", "Vi
 
 export const articles: Article[] = [
   {
+    slug: "seance-de-travail-tutelle-universite-yaounde-2-soa",
+    title: "Rentrée des Licences et Masters professionnels 2026-2027 : séance de travail avec l’Université de Yaoundé II-Soa",
+    excerpt:
+      "L’Institut Universitaire HIBM a tenu une séance de travail avec sa tutelle académique, l’Université de Yaoundé II-Soa, en vue de la rentrée des Licences et Masters professionnels 2026-2027.",
+    category: "Institution",
+    publishedAt: "2026-12-19",
+    cover: "/images/actualites/seance-de-travail-tutelle-universite-yaounde-2-soa",
+    body: [
+      {
+        type: "p",
+        text: "L’Institut Universitaire HIBM a tenu une séance de travail avec sa tutelle académique, l’Université de Yaoundé II-Soa, en vue de la rentrée académique des Licences professionnelles et des Masters professionnels 2026-2027.",
+      },
+      { type: "h2", text: "Une tutelle académique" },
+      {
+        type: "p",
+        text: "L’Université de Yaoundé II fait partie des universités de tutelle de HIBM, avec les universités de Yaoundé I, de Buéa et de Dschang. La liste des Licences et Masters professionnels proposés figure sur la page Formations.",
+      },
+      { type: "h2", text: "En images" },
+      {
+        type: "gallery",
+        images: [{ src: "/images/actualites/seance-de-travail-tutelle-universite-yaounde-2-soa/2", alt: "Séance de travail entre l’équipe de HIBM et la délégation de l’Université de Yaoundé II-Soa", wide: true }],
+      },
+    ],
+  },
+  {
     slug: "examens-controle-continu-comptabilite-generale-cge1",
     title: "Examens de contrôle continu du 1er semestre : Comptabilité générale (CGE\u00a01)",
     excerpt:
