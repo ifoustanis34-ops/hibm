@@ -12,6 +12,42 @@ export const articleCategories = ["Formations", "Institution", "Admissions", "Vi
 
 export const articles: Article[] = [
   {
+    slug: "examens-controle-continu-comptabilite-generale-cge1",
+    title: "Examens de contrôle continu du 1er semestre : Comptabilité générale (CGE\u00a01)",
+    excerpt:
+      "Le 14 décembre 2026, les étudiants de la filière CGE 1 ont passé l’examen de contrôle continu du premier semestre en Comptabilité générale (année académique 2026-2027).",
+    category: "Vie étudiante",
+    publishedAt: "2026-12-19",
+    cover: "/images/actualites/examens-controle-continu-comptabilite-generale-cge1",
+    body: [
+      {
+        type: "p",
+        text: "Le 14 décembre 2026, les étudiants de la filière CGE 1 ont passé l’examen de contrôle continu du premier semestre dans l’unité d’enseignement Comptabilité générale, dans les salles de cours du campus de Mendong.",
+      },
+      { type: "h2", text: "L’épreuve en bref" },
+      {
+        type: "ul",
+        items: [
+          "Épreuve : examen de contrôle continu du 1er semestre",
+          "Unité d’enseignement : Comptabilité générale",
+          "Filière et niveau : CGE 1",
+          "Semestre : 1",
+          "Année académique : 2026-2027",
+          "Date : 14 décembre 2026",
+        ],
+      },
+      { type: "h2", text: "En images" },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/actualites/examens-controle-continu-comptabilite-generale-cge1/2", alt: "Étudiantes en polo HIBM rédigeant leur copie, calculatrice sur la table" },
+          { src: "/images/actualites/examens-controle-continu-comptabilite-generale-cge1/4", alt: "Vue de la salle d’examen depuis le fond, étudiants concentrés sur leurs copies" },
+          { src: "/images/actualites/examens-controle-continu-comptabilite-generale-cge1/3", alt: "Salle d’examen du campus de Mendong pendant l’épreuve de contrôle continu", wide: true },
+        ],
+      },
+    ],
+  },
+  {
     slug: "sept-poles-de-formation",
     title: "Sept pôles de formation pour construire votre parcours",
     excerpt:

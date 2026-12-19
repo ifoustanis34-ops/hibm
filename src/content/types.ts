@@ -91,9 +91,11 @@ export interface Person {
 }
 
 export interface ArticleBlock {
-  type: "p" | "h2" | "ul";
+  type: "p" | "h2" | "ul" | "gallery";
   text?: string;
   items?: string[];
+  /** Bloc « gallery » : photos réelles (chemin sans extension sous /public, texte alternatif, format paysage). */
+  images?: { src: string; alt: string; wide?: boolean }[];
 }
 
 export interface Article {

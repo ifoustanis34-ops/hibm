@@ -7,7 +7,7 @@ import { siteUrl } from "@/lib/seo";
  * Date de dernière mise à jour du contenu. À avancer lors d'une modification de contenu :
  * une date stable (et non la date du build) garde le « lastmod » fiable pour Google.
  */
-const CONTENT_UPDATED = new Date("2026-12-09");
+const CONTENT_UPDATED = new Date("2026-12-19");
 
 /**
  * Plan du site bilingue : chaque page en français et en anglais, avec ses équivalents (hreflang).

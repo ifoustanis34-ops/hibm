@@ -328,10 +328,45 @@ export const enArticleCategories: Record<string, string> = {
   "Vie étudiante": "Student life",
 };
 
-type Block = { type: "p" | "h2"; text: string } | { type: "ul"; items: string[] };
+type Block =
+  | { type: "p" | "h2"; text: string }
+  | { type: "ul"; items: string[] }
+  | { type: "gallery"; images: { src: string; alt: string; wide?: boolean }[] };
 
 /** Articles. « @documents » et « @contacts » sont remplacés dans index.ts par les listes à jour. */
 export const enArticles: Record<string, { title: string; excerpt: string; body: Block[] }> = {
+  "examens-controle-continu-comptabilite-generale-cge1": {
+    title: "First-semester continuous assessment exams: General Accounting (CGE\u00a01)",
+    excerpt:
+      "On 14 December 2026, CGE 1 students sat the first-semester continuous assessment exam in General Accounting (2026-2027 academic year).",
+    body: [
+      {
+        type: "p",
+        text: "On 14 December 2026, CGE 1 students sat the first-semester continuous assessment exam for the General Accounting course unit, in the classrooms of the Mendong campus.",
+      },
+      { type: "h2", text: "The exam at a glance" },
+      {
+        type: "ul",
+        items: [
+          "Exam: first-semester continuous assessment",
+          "Course unit: General Accounting",
+          "Programme and level: CGE 1",
+          "Semester: 1",
+          "Academic year: 2026-2027",
+          "Date: 14 December 2026",
+        ],
+      },
+      { type: "h2", text: "In pictures" },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/actualites/examens-controle-continu-comptabilite-generale-cge1/2", alt: "Students in HIBM polo shirts writing their papers, calculator on the desk" },
+          { src: "/images/actualites/examens-controle-continu-comptabilite-generale-cge1/4", alt: "View of the exam room from the back, students focused on their papers" },
+          { src: "/images/actualites/examens-controle-continu-comptabilite-generale-cge1/3", alt: "Exam room on the Mendong campus during the continuous assessment", wide: true },
+        ],
+      },
+    ],
+  },
   "sept-poles-de-formation": {
     title: "Seven schools of study to build your path",
     excerpt:

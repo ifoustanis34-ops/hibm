@@ -105,6 +105,17 @@ export default async function ArticlePage({ params }: PageProps<"/[lang]/actuali
           {article.body.map((b, i) =>
             b.type === "h2" ? (
               <h2 key={i}>{b.text}</h2>
+            ) : b.type === "gallery" ? (
+              <div key={i} className="mb-8 grid grid-cols-2 gap-3 md:gap-4">
+                {b.images?.map((img) => (
+                  <Photo
+                    key={img.src}
+                    asset={resolveImage(img.src, img.alt, img.alt, locale)}
+                    sizes={img.wide ? "(min-width:1024px) 768px, 100vw" : "(min-width:1024px) 384px, 50vw"}
+                    className={img.wide ? "col-span-2 aspect-[4/3]" : "aspect-[3/4]"}
+                  />
+                ))}
+              </div>
             ) : b.type === "ul" ? (
               <ul key={i}>
                 {b.items?.map((it) => (
