@@ -3,7 +3,14 @@ import { localeNames, localizePath, locales, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { getContent } from "@/content";
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+/**
+ * Adresse publique du site (canonical, sitemap, hreflang, données structurées).
+ * En production, le domaine officiel est utilisé par défaut : un serveur sans .env.production
+ * ne doit jamais annoncer « localhost » à Google.
+ */
+export const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL || (process.env.NODE_ENV === "production" ? "https://hibm-university.com" : "http://localhost:3000")
+).replace(/\/$/, "");
 
 /** Identifiant unique de l'établissement dans les données structurées (référencé par Course, Article…). */
 export const ORG_ID = `${siteUrl}/#organisation`;
